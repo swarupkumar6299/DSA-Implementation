@@ -699,6 +699,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1506,6 +1507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0319-bulb-switcher) |
 | [2503-longest-subarray-with-maximum-bitwise-and](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/2503-longest-subarray-with-maximum-bitwise-and) |
 ## Recursion
 |  |
