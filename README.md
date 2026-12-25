@@ -710,6 +710,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0628-maximum-product-of-three-numbers) |
 | [0650-2-keys-keyboard](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0650-2-keys-keyboard) |
 | [0670-maximum-swap](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0672-bulb-switcher-ii) |
 | [0826-soup-servings](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0826-soup-servings) |
 | [0836-rectangle-overlap](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0877-stone-game) |
@@ -859,6 +860,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0437-path-sum-iii](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0437-path-sum-iii) |
 | [0547-number-of-provinces](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0623-add-one-row-to-tree) |
+| [0672-bulb-switcher-ii](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0672-bulb-switcher-ii) |
 | [0776-n-ary-tree-postorder-traversal](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0776-n-ary-tree-postorder-traversal) |
 | [0871-keys-and-rooms](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0871-keys-and-rooms) |
 | [0904-leaf-similar-trees](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0904-leaf-similar-trees) |
@@ -1065,6 +1067,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0623-add-one-row-to-tree) |
+| [0672-bulb-switcher-ii](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0672-bulb-switcher-ii) |
 | [0871-keys-and-rooms](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0871-keys-and-rooms) |
 | [1036-rotting-oranges](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/1036-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/1096-brace-expansion-ii) |
@@ -1365,6 +1368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0342-power-of-four) |
 | [0476-number-complement](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0476-number-complement) |
+| [0672-bulb-switcher-ii](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0672-bulb-switcher-ii) |
 | [0934-bitwise-ors-of-subarrays](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/0934-bitwise-ors-of-subarrays) |
 | [1386-cinema-seat-allocation](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/1386-cinema-seat-allocation) |
 | [1435-xor-queries-of-a-subarray](https://github.com/swarupkumar6299/DSA-Implementation/tree/master/1435-xor-queries-of-a-subarray) |
